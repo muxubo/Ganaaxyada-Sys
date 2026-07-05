@@ -74,4 +74,4 @@ class placesController extends Controller
             'alert-type' => 'success'
         ]);
     } // End Method
-}
+}g
